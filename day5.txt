@@ -1,0 +1,3 @@
+This is my first file in feature - one branch.
+Iam dieheart fan boy of jr NTR.
+I am learning Git and GitHub.
